@@ -1,0 +1,23 @@
+{
+  "name": "pagecraft-pdf-editor",
+  "version": "1.0.0",
+  "description": "A clean desktop PDF editor built with Electron — open, rotate, delete, append PDFs, and save safely as a new file.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "pdf",
+    "editor",
+    "pdf-lib"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^3.11.174"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11"
+  }
+}
