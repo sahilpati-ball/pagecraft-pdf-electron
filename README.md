@@ -26,6 +26,9 @@ npm install
 npm start
 ```
 
+> **Windows PowerShell tip:** If PowerShell blocks `npm.ps1`, use `npm.cmd install` and `npm.cmd start`.
+> If Electron skips its binary download on npm 11+, run `node node_modules/electron/install.js` once before `npm start`.
+
 ## Keyboard Shortcuts
 
 | Shortcut | Action |
